@@ -1,0 +1,15 @@
+*.wdb
+*.jou
+*.log
+*.pb
+*.zip
+*.str
+xsim.dir/
+work/
+work_lint/
+work-obj*.cf
+__pycache__/
+*.pyc
+.Xil/
+build/
+vivado_pid*/
